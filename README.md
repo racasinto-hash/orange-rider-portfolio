@@ -128,3 +128,35 @@ ORANGE RIDER is an example of transforming an idea into a functional mobile plat
 
 ### 🧡 ORANGE RIDER
 **Delivering Beyond Expectations**
+
+
+---
+
+## 📸 App Preview Gallery
+
+### Customer App
+![Customer Dashboard](CUSTOMER-DASHBOARD.jfif)
+
+### Live GPS Map
+![Customer Live Map](CUSTOMER LIVE MAP.jfif)
+
+### Booking
+![Booking Screen](BOOKING SCREEN.jfif)
+
+### Merchant Platform
+![Merchant Dashboard](MERCHANT DASHBOARD.jfif)
+
+### Merchant Menu
+![Merchant Menu](MERCHANT MENU.jfif)
+
+### Merchant Schedule
+![Merchant Schedule](MERCHANT SCHEDULE.jfif)
+
+### Messaging
+![Messaging](MESSAGING.jfif)
+
+### Admin Dashboard
+![Admin Dashboard](admin dashboard.PNG)
+
+### Admin Dark Mode
+![Admin Dark Mode](admindarkmode.PNG)
