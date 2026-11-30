@@ -1,162 +1,118 @@
+<div align="center">
+
 # 🧡 ORANGE RIDER
-### Delivering Beyond Expectations
 
-An AI-assisted mobile delivery platform designed to connect customers, merchants, and riders through a streamlined ordering, delivery, and tracking experience.
+**Local pick-up & delivery platform for Koronadal City, Banga and Surallah (South Cotabato, PH)**
 
-ORANGE RIDER combines customer booking, merchant management, rider delivery workflows, GPS-based features, and administrative operations into one platform.
+A three-sided platform connecting **customers**, **riders** and **merchants**, run from a web-based **admin & dispatch portal**.
 
----
+![React Native](https://img.shields.io/badge/React_Native-20232A?style=flat&logo=react&logoColor=61DAFB)
+![Expo](https://img.shields.io/badge/Expo-000020?style=flat&logo=expo&logoColor=white)
+![TypeScript](https://img.shields.io/badge/TypeScript-3178C6?style=flat&logo=typescript&logoColor=white)
+![Supabase](https://img.shields.io/badge/Supabase-3FCF8E?style=flat&logo=supabase&logoColor=white)
+![PostgreSQL](https://img.shields.io/badge/PostgreSQL-4169E1?style=flat&logo=postgresql&logoColor=white)
+![Vite](https://img.shields.io/badge/Vite-646CFF?style=flat&logo=vite&logoColor=white)
+![Vercel](https://img.shields.io/badge/Vercel-000000?style=flat&logo=vercel&logoColor=white)
 
-## 📱 Project Overview
+**Status:** Google Play closed testing → preparing for production release
 
-ORANGE RIDER is a mobile delivery application with an integrated merchant platform and web-based administrative dashboard.
+</div>
 
-The platform is designed to support:
-
-- Customer delivery booking
-- Pickup and delivery services
-- Food delivery
-- Pabili services
-- Grocery and parcel delivery
-- Merchant product management
-- Rider location tracking
-- Delivery route calculation
-- Customer, merchant, and rider communication
-- Administrative monitoring and dispatch management
+> **Note:** This repository is a portfolio showcase. The application source code is kept in a private repository.
 
 ---
 
-## 🚀 Key Features
+## 📌 The Problem
 
-### 👤 Customer App
-- Delivery booking interface
-- Service selection
-- Live map interface
-- Order management
-- Messaging
-- Multiple delivery service options
+Smaller towns in South Cotabato rely on informal delivery arrangements — text messages, personal contacts and cash-only deals with no tracking. ORANGE RIDER gives customers, local stores and riders one app for booking, tracking and paying for deliveries, with an admin team overseeing operations.
 
-### 🏪 Merchant Platform
-- Merchant dashboard
-- Product and menu management
-- Store schedule management
-- Order-related workflows
+## ⚙️ What It Does
 
-### 🛵 Delivery Workflow
-- Rider-oriented delivery operations
-- GPS and map-based functionality
-- Delivery coordination
-- Order status workflows
+| Role | Key features |
+|---|---|
+| 👤 **Customer** | Book pick-up & delivery, pabili (buy-for-me), food, grocery, parcel and document delivery · pin pickup/drop-off on a map · see nearby online riders · choose payment method · chat with rider/merchant · order history |
+| 🛵 **Rider** | Motorcycle and tricycle riders · go online/offline with GPS location · accept and complete deliveries · status updates · cash remittance to the platform |
+| 🏪 **Merchant** | Store profile with approval flow · product & menu management (price, category, sold-out toggle) · store hours & operating days · exact store map pin · incoming-order dashboard |
+| 🖥️ **Admin** | Live operations map · live dispatch · rider applications & customer verification · merchant management · payments & remittance · adjustable fares and commission · support inbox · reports & audit · light/dark mode |
 
-### 🖥️ Administrative Dashboard
-- Administrative monitoring
-- Dispatch management
-- Account management
-- Platform operational controls
+## 🧠 Technical Highlights
 
----
+- **Route-based fare calculation** — fares are computed from the actual road distance between the two pins (OSRM routing on OpenStreetMap), using one uniform fare model across all three service areas.
+- **Role-based access** — one Supabase backend serves four roles; data access is enforced with PostgreSQL Row Level Security policies.
+- **Live location** — rider GPS positions are shown on Leaflet / OpenStreetMap maps in both the customer app and the admin portal.
+- **Admin-configurable business rules** — base fare, per-km rate, minimum fare and platform commission are set from the admin portal, not hard-coded.
+- **Multiple payment flows** — cash before purchase (for pabili), cash on delivery, and online payment.
+- **Production readiness** — Firebase Crashlytics for crash reporting, Google Play data-safety declaration, closed testing track.
 
-## 📸 Project Screenshots
+## 🏗️ Architecture
 
-### Customer Dashboard
-![Customer Dashboard](CUSTOMER-DASHBOARD.jiff)
-
-### Customer Live Map
-![Customer Live Map](CUSTOMER%20LIVE%20MAP.jiff)
-
-### Booking Screen
-![Booking Screen](BOOKING%20SCREEN.jiff)
-
-### Mode of Payment
-![Mode of Payment](MODE%20OF%20PAYMENT.jiff)
-
-### Merchant Dashboard
-![Merchant Dashboard](MERCHANT%20DASHBOARD.jiff)
-
-### Merchant Menu
-![Merchant Menu](MERCHANT%20MENU.jiff)
-
-### Merchant Schedule
-![Merchant Schedule](MERCHANT%20SCHEDULE.jiff)
-
-### Messaging
-![Messaging](MESSAGING.jiff)
-
-### Admin Dashboard
-![Admin Dashboard](admin%20dashboard.PNG)
-
-### Admin Dark Mode
-![Admin Dark Mode](admindarkmode.PNG)
+```
+┌──────────────────────────┐        ┌──────────────────────────┐
+│  Mobile app (Expo / RN)  │        │  Admin & dispatch portal │
+│  Customer · Rider ·      │        │  Vite + TypeScript       │
+│  Merchant                │        │  Hosted on Vercel        │
+└────────────┬─────────────┘        └────────────┬─────────────┘
+             │                                   │
+             └───────────────┬───────────────────┘
+                             ▼
+              ┌──────────────────────────────┐
+              │           Supabase           │
+              │  Auth · PostgreSQL + RLS ·   │
+              │  Storage                     │
+              └──────────────────────────────┘
+                             │
+              OpenStreetMap / OSRM (maps & routing)
+```
 
 ---
 
-## 🛠️ Technology Stack
+## 📸 Screenshots
 
-- React Native
-- Expo
-- TypeScript / JavaScript
-- Supabase
-- PostgreSQL
-- GPS and map-based features
-- API integration
+### Customer app
 
----
+<p align="center">
+  <img src="CUSTOMER-DASHBOARD.jfif" width="200" alt="Customer home screen" />
+  <img src="CUSTOMER%20LIVE%20MAP.jfif" width="200" alt="Nearby riders live map" />
+  <img src="BOOKING%20SCREEN.jfif" width="200" alt="Booking screen with map pins" />
+  <img src="MODE%20OF%20PAYMENT.jfif" width="200" alt="Payment method and fare" />
+</p>
+<p align="center"><sub>Home &nbsp;·&nbsp; Nearby riders map &nbsp;·&nbsp; Booking &nbsp;·&nbsp; Payment & automatic fare</sub></p>
 
-## 💡 Development Highlights
+### Merchant app & messaging
 
-- AI-assisted application development
-- Mobile application interface development
-- Backend integration
-- Database-driven application workflows
-- User role-based functionality
-- Map and location-based features
-- Merchant platform development
-- Administrative dashboard development
-- Iterative testing and debugging
+<p align="center">
+  <img src="MERCAHNT%20DASHBOARD.jfif" width="200" alt="Merchant dashboard" />
+  <img src="MERCHANT%20MENU.jfif" width="200" alt="Merchant product menu" />
+  <img src="MERCHANT%20SCHEDULE.jfif" width="200" alt="Merchant store hours" />
+  <img src="MESSAGING.jfif" width="200" alt="Customer and merchant chat" />
+</p>
+<p align="center"><sub>Merchant dashboard &nbsp;·&nbsp; Products & menu &nbsp;·&nbsp; Store hours &nbsp;·&nbsp; In-app messaging</sub></p>
 
----
+### Admin & dispatch portal
 
-## 👨‍💻 Developer
-
-AI-Assisted App Developer & Product Builder
-
-I build practical mobile applications and digital platforms using modern development tools, AI-assisted coding workflows, backend integrations, and iterative product development.
-
-ORANGE RIDER is an example of transforming an idea into a functional mobile platform with customer-facing features, merchant workflows, and administrative tools.
+<p align="center">
+  <img src="admin%20dashboard.PNG" width="800" alt="Admin control center, light mode" />
+</p>
+<p align="center">
+  <img src="admindarkmode.PNG" width="800" alt="Admin control center, dark mode" />
+</p>
+<p align="center"><sub>Control center with live map, rider status, revenue and review queue — light & dark mode</sub></p>
 
 ---
 
-### 🧡 ORANGE RIDER
-**Delivering Beyond Expectations**
+## 🛠️ Tech Stack
 
+| Layer | Tools |
+|---|---|
+| Mobile | React Native, Expo, TypeScript |
+| Web admin | Vite, TypeScript, Vercel |
+| Backend | Supabase (Auth, PostgreSQL, Row Level Security, Storage) |
+| Maps & routing | Leaflet, OpenStreetMap, OSRM |
+| Monitoring | Firebase Crashlytics |
+| Distribution | Google Play Console (closed testing) |
 
----
+## 👨‍💻 About the Developer
 
-## 📸 App Preview Gallery
+Built by **Rex Casinto** — full-stack mobile app developer using AI-assisted workflows to design, build, test and ship real products.
 
-### Customer App
-![Customer Dashboard](CUSTOMER-DASHBOARD.jfif)
-
-### Live GPS Map
-![Customer Live Map](CUSTOMER LIVE MAP.jfif)
-
-### Booking
-![Booking Screen](BOOKING SCREEN.jfif)
-
-### Merchant Platform
-![Merchant Dashboard](MERCHANT DASHBOARD.jfif)
-
-### Merchant Menu
-![Merchant Menu](MERCHANT MENU.jfif)
-
-### Merchant Schedule
-![Merchant Schedule](MERCHANT SCHEDULE.jfif)
-
-### Messaging
-![Messaging](MESSAGING.jfif)
-
-### Admin Dashboard
-![Admin Dashboard](admin dashboard.PNG)
-
-### Admin Dark Mode
-![Admin Dark Mode](admindarkmode.PNG)
+📂 More projects: [github.com/racasinto-hash](https://github.com/racasinto-hash)
