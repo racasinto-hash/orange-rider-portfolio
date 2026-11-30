@@ -1,9 +1,9 @@
 # 🧡 ORANGE RIDER
 ### Delivering Beyond Expectations
 
-**ORANGE RIDER** is an AI-assisted mobile delivery platform designed to connect customers, merchants, and riders through a streamlined ordering, delivery, and tracking experience.
+An AI-assisted mobile delivery platform designed to connect customers, merchants, and riders through a streamlined ordering, delivery, and tracking experience.
 
-Built with a focus on practical local delivery operations, user-friendly interfaces, real-time location features, and merchant management tools.
+ORANGE RIDER combines customer booking, merchant management, rider delivery workflows, GPS-based features, and administrative operations into one platform.
 
 ---
 
@@ -28,32 +28,65 @@ The platform is designed to support:
 
 ## 🚀 Key Features
 
-### Customer App
-- Interactive map and location pin selection
-- Pickup and delivery booking
-- Road-distance-based fare calculation
-- Multiple payment method selections
-- Nearby rider visualization
-- Order management and tracking
-- Messaging functionality
+### 👤 Customer App
+- Delivery booking interface
+- Service selection
+- Live map interface
+- Order management
+- Messaging
+- Multiple delivery service options
 
-### Merchant Platform
+### 🏪 Merchant Platform
 - Merchant dashboard
-- Store profile management
 - Product and menu management
-- Product availability controls
-- Store operating hours
-- Private support messaging
+- Store schedule management
+- Order-related workflows
+
+### 🛵 Delivery Workflow
+- Rider-oriented delivery operations
+- GPS and map-based functionality
+- Delivery coordination
+- Order status workflows
+
+### 🖥️ Administrative Dashboard
+- Administrative monitoring
+- Dispatch management
+- Account management
+- Platform operational controls
+
+---
+
+## 📸 Project Screenshots
+
+### Customer Dashboard
+![Customer Dashboard](CUSTOMER-DASHBOARD.jiff)
+
+### Customer Live Map
+![Customer Live Map](CUSTOMER%20LIVE%20MAP.jiff)
+
+### Booking Screen
+![Booking Screen](BOOKING%20SCREEN.jiff)
+
+### Mode of Payment
+![Mode of Payment](MODE%20OF%20PAYMENT.jiff)
+
+### Merchant Dashboard
+![Merchant Dashboard](MERCHANT%20DASHBOARD.jiff)
+
+### Merchant Menu
+![Merchant Menu](MERCHANT%20MENU.jiff)
+
+### Merchant Schedule
+![Merchant Schedule](MERCHANT%20SCHEDULE.jiff)
+
+### Messaging
+![Messaging](MESSAGING.jiff)
 
 ### Admin Dashboard
-- Live operations map
-- Rider and merchant monitoring
-- Delivery dispatch management
-- Account management
-- Applications and verification management
-- Support inbox
-- Fare and system settings
-- Light and dark mode interface
+![Admin Dashboard](admin%20dashboard.PNG)
+
+### Admin Dark Mode
+![Admin Dark Mode](admindarkmode.PNG)
 
 ---
 
@@ -64,72 +97,34 @@ The platform is designed to support:
 - TypeScript / JavaScript
 - Supabase
 - PostgreSQL
-- OpenStreetMap
-- OSRM Routing
-- GitHub
+- GPS and map-based features
+- API integration
 
 ---
 
-## 📸 Project Screenshots
+## 💡 Development Highlights
 
-### Customer Dashboard
-
-![Customer Dashboard](CUSTOMER-DASHBOARD.jfif)
-
-### Customer Live Map
-
-![Customer Live Map](CUSTOMER%20LIVE%20MAP.jfif)
-
-### Booking Screen
-
-![Booking Screen](BOOKING%20SCREEN.jfif)
-
-### Payment Method
-
-![Payment Method](MODE%20OF%20PAYMENT.jfif)
-
-### Merchant Dashboard
-
-![Merchant Dashboard](MERCHANT%20DASHBOARD.jfif)
-
-### Merchant Menu Management
-
-![Merchant Menu](MERCHANT%20MENU.jfif)
-
-### Merchant Store Schedule
-
-![Merchant Schedule](MERCHANT%20SCHEDULE.jfif)
-
-### Messaging
-
-![Messaging](MESSAGING.jfif)
-
-### Admin Dashboard — Dark Mode
-
-![Admin Dark Mode](admindarkmode.PNG)
-
-### Admin Dashboard
-
-![Admin Dashboard](admin%20dashboard.PNG)
-
----
-
-## 💡 Development Approach
-
-This project demonstrates AI-assisted application development, UI design, feature integration, backend configuration, database management, troubleshooting, and iterative product development.
-
-AI tools were used as development collaborators to accelerate prototyping, implementation, debugging, and refinement.
+- AI-assisted application development
+- Mobile application interface development
+- Backend integration
+- Database-driven application workflows
+- User role-based functionality
+- Map and location-based features
+- Merchant platform development
+- Administrative dashboard development
+- Iterative testing and debugging
 
 ---
 
 ## 👨‍💻 Developer
 
-Independent AI-assisted app developer and product builder focused on developing practical mobile applications, digital platforms, and business solutions.
+AI-Assisted App Developer & Product Builder
 
-**Project:** ORANGE RIDER  
-**Repository:** Portfolio showcase  
-**Status:** Application development and operational testing
+I build practical mobile applications and digital platforms using modern development tools, AI-assisted coding workflows, backend integrations, and iterative product development.
+
+ORANGE RIDER is an example of transforming an idea into a functional mobile platform with customer-facing features, merchant workflows, and administrative tools.
 
 ---
 
-*This repository showcases selected screens and features of ORANGE RIDER. Proprietary application source code and sensitive operational information are not included.*
+### 🧡 ORANGE RIDER
+**Delivering Beyond Expectations**
